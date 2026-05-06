@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Quick Crop to Clipboard",
+  "version": "1.0",
+  "description": "Crop ảnh màn hình và tự động lưu vào clipboard",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "action": {
+    "default_title": "Bắt đầu Crop"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
